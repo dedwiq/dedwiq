@@ -1,41 +1,22 @@
-<div align="center">
+# Oi, sou o Gustavo
 
-# Olá, eu sou o Gustavo — `dedwiq`
+No GitHub eu assino como `dedwiq`. Faço front-end e escrevo — e, quase sempre, acabo fazendo os dois ao mesmo tempo: quando uma ideia de personagem vira site, sou eu quem escreve o texto e monta a página.
 
-**Criador de histórias e desenvolvedor front-end.**
+## O que ando fazendo
 
-Transformo lore, personagens e ideias em experiências web: texto bem escrito, design com identidade e interações que fazem o visitante querer ficar.
+**El Rosengo** é o projeto mais recente. Um site sobre o bicho rosa de Matagalé: o boné que abre dimensão, o grito que serve como resposta, a história do boné perdido e um rádio com três músicas que eu fiz no Suno. Escrevi a lore, montei as páginas e tratei das imagens. [Abrir o site](https://dedwiq.github.io/El-Rosengo/) · [Ver o código](https://github.com/dedwiq/El-Rosengo)
 
-[Perfil no GitHub](https://github.com/dedwiq) · [El Rosengo](https://dedwiq.github.io/El-Rosengo/) · [Passarex-](https://github.com/dedwiq/Passarex-)
+**Passarex-** é o arquivo que mantenho há mais tempo. Vou registrando ocorrências, incidentes e as entidades que aparecem em volta do Passarex. Não é um site bonitinho: é um arquivo, e é essa a ideia. [Ver o código](https://github.com/dedwiq/Passarex-)
 
-</div>
+## Como eu trabalho
 
-## Sobre
+Código à mão: HTML, CSS e JavaScript puro. Sem build, sem framework, sem dependência que não esteja fazendo falta. Gosto de página que abre depressa e que funcione direito no celular.
 
-Sou o dedwiq (Gustavo). Gosto de construir coisas que contam alguma coisa — sites, arquivos documentais e universos fictícios com personalidade. Meu trabalho mistura **narração**, **front-end** e **design visual**, sempre com atenção aos detalhes que fazem uma página parecer viva.
+Texto eu leio em voz alta antes de publicar. Se soar como máquina, volto e reescrevo. Sim, este README passou por isso umas duas vezes.
 
-Quando estou desenvolvendo, prefiro soluções simples e duráveis: HTML semântico, CSS moderno e JavaScript puro, sem depender de frameworks ou etapas de build quando não faz sentido.
+## Links
 
-## Projetos
+- [El Rosengo — o site](https://dedwiq.github.io/El-Rosengo/)
+- [Passarex- — o arquivo](https://github.com/dedwiq/Passarex-)
 
-| Projeto | Descrição | Links |
-| --- | --- | --- |
-| **El Rosengo** | Site estático sobre a lenda rosa de Matagalé: lore, galeria, mistérios, interações e um jukebox com as músicas oficiais do Suno. | [Site](https://dedwiq.github.io/El-Rosengo/) · [Código](https://github.com/dedwiq/El-Rosengo) |
-| **Passarex-** | Arquivo documental dedicado ao registro, estudo e catalogação de Passarex, suas características, ocorrências, incidentes e entidades relacionadas. | [Código](https://github.com/dedwiq/Passarex-) |
-
-## O que eu faço
-
-- **Front-end:** HTML, CSS e JavaScript — layouts responsivos, acessibilidade e interações no navegador.
-- **Conteúdo e lore:** escrita, roteiro, fichas de personagem e construção de mundo.
-- **Design de interface:** identidade visual, tipografia, composição e detalhes que dão personalidade à página.
-- **Publicação:** GitHub Pages, sites estáticos e versionamento com Git.
-
-## Onde me encontrar
-
-- **GitHub:** [@dedwiq](https://github.com/dedwiq)
-- **El Rosengo:** [dedwiq.github.io/El-Rosengo](https://dedwiq.github.io/El-Rosengo/)
-- **Passarex-:** [github.com/dedwiq/Passarex-](https://github.com/dedwiq/Passarex-)
-
----
-
-Feito com cuidado, café e um boné dimensional. 🧢💗
+Se quiser conversar sobre qualquer um dos dois, abre uma issue por aqui. Eu respondo.
