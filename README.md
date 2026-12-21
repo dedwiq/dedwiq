@@ -8,12 +8,6 @@ No GitHub eu assino como `dedwiq`. Faço front-end e escrevo — e, quase sempre
 
 **Passarex-** é o arquivo que mantenho há mais tempo. Vou registrando ocorrências, incidentes e as entidades que aparecem em volta do Passarex. Não é um site bonitinho: é um arquivo, e é essa a ideia. [Ver o código](https://github.com/dedwiq/Passarex-)
 
-## Como eu trabalho
-
-Código à mão: HTML, CSS e JavaScript puro. Sem build, sem framework, sem dependência que não esteja fazendo falta. Gosto de página que abre depressa e que funcione direito no celular.
-
-Texto eu leio em voz alta antes de publicar. Se soar como máquina, volto e reescrevo. Sim, este README passou por isso umas duas vezes.
-
 ## Links
 
 - [El Rosengo — o site](https://dedwiq.github.io/El-Rosengo/)
