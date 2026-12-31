@@ -1,7 +1,5 @@
 # Oi, sou o Gustavo
 
-No GitHub eu assino como `dedwiq`. Faço front-end e escrevo — e, quase sempre, acabo fazendo os dois ao mesmo tempo: quando uma ideia de personagem vira site, sou eu quem escreve o texto e monta a página.
-
 ## O que ando fazendo
 
 **El Rosengo** é o projeto mais recente. Um site sobre o bicho rosa de Matagalé: o boné que abre dimensão, o grito que serve como resposta, a história do boné perdido e um rádio com três músicas que eu fiz no Suno. Escrevi a lore, montei as páginas e tratei das imagens. [Abrir o site](https://dedwiq.github.io/El-Rosengo/) · [Ver o código](https://github.com/dedwiq/El-Rosengo)
